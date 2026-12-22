@@ -1,6 +1,6 @@
 {
   "name": "@mxcoppell/options-toolbox",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Calculate monthly stock options expiration dates with market holiday handling",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
